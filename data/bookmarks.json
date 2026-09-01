@@ -265,6 +265,13 @@
       "description": "国外视频网站",
       "category": "影音生活",
       "faviconUrl": "https://www.youtube.com/favicon.ico"
+    },
+    {
+      "title": "元宝",
+      "url": "https://yuanbao.tencent.com/",
+      "description": "腾讯旗下 AI 助手",
+      "category": "AI工具",
+      "faviconUrl": "https://yuanbao.tencent.com/favicon.ico"
     }
   ]
 }
