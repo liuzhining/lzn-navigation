@@ -272,6 +272,13 @@
       "description": "腾讯旗下 AI 助手",
       "category": "AI工具",
       "faviconUrl": "https://yuanbao.tencent.com/favicon.ico"
+    },
+    {
+      "title": "网易企业邮箱",
+      "url": "https://mail.qiye.163.com/",
+      "description": "info@liuzhining.com的域名邮箱",
+      "category": "工作效率",
+      "faviconUrl": "https://mail.qiye.163.com/favicon.ico"
     }
   ]
 }
